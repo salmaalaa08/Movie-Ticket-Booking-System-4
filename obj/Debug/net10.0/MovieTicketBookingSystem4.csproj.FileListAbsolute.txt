@@ -1,0 +1,14 @@
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/bin/Debug/net10.0/MovieTicketBookingSystem4
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/bin/Debug/net10.0/MovieTicketBookingSystem4.deps.json
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/bin/Debug/net10.0/MovieTicketBookingSystem4.runtimeconfig.json
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/bin/Debug/net10.0/MovieTicketBookingSystem4.dll
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/bin/Debug/net10.0/MovieTicketBookingSystem4.pdb
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.AssemblyInfoInputs.cache
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.AssemblyInfo.cs
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.csproj.CoreCompileInputs.cache
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.dll
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/refint/MovieTicketBookingSystem4.dll
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.pdb
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/MovieTicketBookingSystem4.genruntimeconfig.cache
+/Users/salmaalaa/Backend/MovieTicketBookingSystem4/obj/Debug/net10.0/ref/MovieTicketBookingSystem4.dll

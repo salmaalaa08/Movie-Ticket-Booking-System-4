@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MovieTicketBookingSystem4/1.0.0": {
+        "runtime": {
+          "MovieTicketBookingSystem4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MovieTicketBookingSystem4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
